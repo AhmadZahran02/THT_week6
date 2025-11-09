@@ -1,0 +1,21 @@
+Ahmad Naupal Zahran (1052233010)
+1.	Proses Pengembangan
+
+Selama membangun halaman portofolio, perbedaan paling terasa antara Bootstrap 5 dan Tailwind CSS adalah 
+pada cara penggunaan komponennya. Bootstrap menggunakan pendekatan berbasis komponen siap pakai seperti card, button, dan form-control, sehingga proses setup awal terasa lebih cepat.
+Cukup menambahkan kelas standar yang sudah disediakan, tampilan langsung jadi dengan desain konsisten tanpa banyak modifikasi CSS tambahan.
+Sebaliknya, Tailwind CSS menggunakan pendekatan utility-first yang memberikan kontrol penuh terhadap setiap detail tampilan.
+Meskipun awalnya terasa lebih lambat karena harus menulis banyak kelas utilitas, namun hasilnya lebih fleksibel dan bisa menyesuaikan gaya sesuai keinginan.
+
+2.	Ukuran File & Kustomisasi
+
+Dari segi ukuran dan kerapian file HTML, versi Bootstrap terlihat lebih bersih karena hanya menggunakan beberapa kelas seperti .card atau .btn. 
+Sementara versi Tailwind lebih 'verbose' karena setiap elemen memiliki banyak kelas untuk margin, padding, warna, dan ukuran.
+Namun, Tailwind unggul dalam kustomisasi karena semua pengaturan bisa dilakukan langsung di HTML tanpa harus membuat file CSS tambahan.
+Bootstrap lebih terbatas karena styling-nya mengikuti tema default kecuali dilakukan override melalui CSS kustom.
+
+3.	Kesimpulan
+
+Secara keseluruhan, Bootstrap 5 cocok digunakan untuk proyek yang membutuhkan hasil cepat dan tampilan konsisten seperti dashboard, website perusahaan, atau prototipe cepat.
+Sementara Tailwind CSS lebih cocok untuk proyek yang menuntut kebebasan desain dan kustomisasi tinggi seperti portofolio pribadi, landing page kreatif,
+atau aplikasi dengan identitas visual unik. Dalam studi kasus ini, Bootstrap membantu membangun struktur lebih cepat, tetapi Tailwind memberikan hasil yang lebih personal dan fleksibel.
